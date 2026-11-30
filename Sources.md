@@ -1,4 +1,4 @@
-# Yulemdo manbalari
+# Yulemdo Sources
 
 - https://www.yulemdo.uz/about
 - https://www.yulemdo.uz/terms
