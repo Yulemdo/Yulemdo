@@ -1,43 +1,43 @@
-# Yulemdo haqida
+# 🦊 About Yulemdo
 
-Bu hujjatlar katalogi Yulemdo ekotizimi haqida muhim ma’lumotlarni jamlaydi. Ushbu repository dastur kodini ishga tushirish uchun emas, balki Yulemdo’ning g‘oyasi, yo‘nalishlari, tamoyillari va rivojlanish rejasini saqlash uchun xizmat qiladi.
+This documentation directory collects key information about the Yulemdo ecosystem. The repository is not meant for running application code; it stores Yulemdo's vision, directions, principles, and development plan.
 
-## Yulemdo nima?
+## What is Yulemdo?
 
-Yulemdo — O‘zbekistonda yaratilayotgan mustaqil raqamli ekotizim. Uning maqsadi foydalanuvchilarga qulay, xavfsiz va mahalliy ehtiyojlarga mos raqamli xizmatlarni yagona ekotizimga birlashtirishdir.
+Yulemdo is an independent digital ecosystem being built in Uzbekistan. Its goal is to bring convenient, secure digital services, tailored to local needs, together into a single ecosystem.
 
-## Asosiy yo‘nalishlar
+## 🧭 Core Directions
 
-- **Yulemdo Search** — qidiruv va ma’lumot topish tajribasi
-- **Yulemdo Account** — yagona akkaunt va foydalanuvchi profili
-- **Yulemdo orqali kirish** — qo‘llab-quvvatlanadigan xizmatlarga yagona kirish
-- **Developer Platform** — kelajakdagi API, SDK va integratsiyalar yo‘nalishi
-- **Yulemdo AI** — hujjatlar, API va boshqa manbalar bilan ishlaydigan kelajakdagi AI yo‘nalishi
+- **Yulemdo Search**: the search and information-discovery experience
+- **Yulemdo Account**: a single account and user profile
+- **Sign in with Yulemdo**: one sign-in for supported services
+- **Developer Platform**: the future direction for APIs, SDKs, and integrations
+- **Yulemdo AI**: a future AI direction that works with documentation, APIs, and other sources
 
-## Ushbu repository’da nimalar saqlanadi?
+## ✅ What This Repository Contains
 
-- Yulemdo haqida umumiy ma’lumotlar
-- Ekotizim yo‘nalishlari va xizmatlar tavsifi
-- Mahsulot g‘oyalari va konsepsiyalar
-- Arxitektura bo‘yicha qarashlar
-- Rivojlanish bosqichlari va roadmap
-- Brend, til va foydalanuvchi tajribasi tamoyillari
-- Hamkorlik va hissa qo‘shish bo‘yicha ma’lumotlar
-- Kelajakdagi xizmatlar uchun konseptual hujjatlar
+- General information about Yulemdo
+- Descriptions of ecosystem directions and services
+- Product ideas and concepts
+- Architectural perspectives
+- Development stages and roadmap
+- Principles for brand, language, and user experience
+- Information about collaboration and contributing
+- Concept documents for future services
 
-## Ushbu repository’da nimalar saqlanmaydi?
+## 🚫 What This Repository Does Not Contain
 
-- Ishga tushiriladigan dastur kodi
-- Lokal o‘rnatish bo‘yicha texnik buyruqlar
-- Haqiqiy maxfiy kalitlar yoki parollar
-- Hali tasdiqlanmagan ma’lumotlar rasmiy fakt sifatida
+- Runnable application code
+- Technical commands for local installation
+- Real secret keys or passwords
+- Unconfirmed information presented as official fact
 
-## Hujjatlardan foydalanish
+## 📖 Using the Documentation
 
-- Ekotizim tuzilmasi uchun [architecture.md](architecture.md) faylini o‘qing.
-- Rivojlanish rejasi uchun [roadmap.md](roadmap.md) faylini o‘qing.
-- Umumiy hujjatlar ro‘yxati uchun [README.md](README.md) sahifasiga o‘ting.
+- For the structure of the ecosystem, read [architecture.md](architecture.md).
+- For the development plan, read [roadmap.md](roadmap.md).
+- For the full list of documents, go to [README.md](README.md).
 
-## Hujjatlarni yangilash qoidasi
+## 📝 Documentation Update Rule
 
-Yangi ma’lumot qo‘shilganda u aniq, tushunarli va o‘zbek tilida yozilishi kerak. Reja yoki taxminlar **rejalashtirilmoqda**, **kelajakdagi yo‘nalish** yoki **taklif** sifatida belgilanadi. Tasdiqlanmagan xizmatlar mavjud xizmat sifatida ko‘rsatilmaydi.
+New information must be clear, understandable, and well written. Plans and assumptions should be labeled as **planned**, **future direction**, or **proposal**. Unconfirmed services must never be presented as existing ones.

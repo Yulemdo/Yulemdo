@@ -1,26 +1,26 @@
-# Hujjatlar indeksi
+# 📚 Documentation Index
 
-Bu repository Yulemdo ekotizimi uchun ma’lumotlar va konseptual hujjatlar bazasi hisoblanadi. Bu yerda dastur kodi ishga tushirilmaydi; Yulemdo’ning maqsadi, xizmatlari, tamoyillari va rivojlanish rejalari saqlanadi.
+This repository is the knowledge base and concept documentation for the **Yulemdo** ecosystem. No application code is run here; instead, it holds Yulemdo's goals, services, principles, and development plans.
 
-## Asosiy hujjatlar
+## 📄 Core Documents
 
-- [Yulemdo haqida](getting-started.md) — repository maqsadi va ekotizim haqida umumiy ma’lumot
-- [architecture.md](architecture.md) — ekotizimning konseptual tuzilishi va asosiy yo‘nalishlari
-- [roadmap.md](roadmap.md) — kelajakdagi rivojlanish bosqichlari
+- [About Yulemdo](getting-started.md): the purpose of this repository and an overview of the ecosystem
+- [architecture.md](architecture.md): the conceptual structure and main areas of the ecosystem
+- [roadmap.md](roadmap.md): the planned stages of future development
 
-## Ma’lumotlar bo‘limlari
+## 🗂️ Topics Covered
 
-- Ekotizim konsepsiyasi
-- Xizmatlar va mahsulot yo‘nalishlari
-- Brend va foydalanuvchi tajribasi
-- Xavfsizlik va maxfiylik tamoyillari
-- AI, API va developer platform g‘oyalari
-- Hamkorlik, hamjamiyat va rivojlanish rejalari
+- Ecosystem concept
+- Services and product directions
+- Brand and user experience
+- Security and privacy principles
+- AI, API, and developer platform ideas
+- Collaboration, community, and development plans
 
-## Muhim eslatma
+## ⚠️ Important Note
 
-Hujjatlarda mavjud xizmatlar, rejalashtirilayotgan imkoniyatlar va takliflar bir-biridan ajratib yozilishi kerak. Hali ishga tushmagan imkoniyatlar kelajakdagi reja yoki konsepsiya sifatida ko‘rsatiladi.
+Documents must clearly separate **existing services**, **planned features**, and **proposals**. Features that have not launched yet should be labeled as future plans or concepts.
 
-## Hissa qo‘shish
+## 🤝 Contributing
 
-Hujjatga tuzatish yoki yangi ma’lumot qo‘shishdan oldin [../CONTRIBUTING.md](../CONTRIBUTING.md) faylini o‘qing. Takliflar aniq manba, izoh yoki tegishli muhokama bilan berilishi ma’qul.
+Before correcting a document or adding new information, please read [../CONTRIBUTING.md](../CONTRIBUTING.md). Suggestions are best submitted with a clear source, explanation, or related discussion.

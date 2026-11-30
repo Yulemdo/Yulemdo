@@ -1,96 +1,103 @@
-# Yulemdo arxitekturasi
+# 🏗️ Yulemdo Architecture
 
-Yulemdo ekotizimi bir nechta xizmat va foydalanuvchi tajribasini birlashtiruvchi platforma sifatida qurilishi kerak. Asosiy maqsad — foydalanuvchi uchun yagona kirish, quyidagi xizmatlar bo‘yicha oson navigatsiya va umumiy token / profile modeli bilan ishlashdir.
+> **Status:** conceptual. This document describes the intended structure, not a finished implementation.
 
-## 1. Asosiy komponentlar
+The Yulemdo ecosystem should be built as a platform that unites multiple services and user experiences. The main goal is a single sign-on for users, easy navigation across services, and a shared token and profile model.
 
-### 1.1 Frontend / user interface
+```text
+┌──────────────────────────────────────────────┐
+│          Frontend / User Interface           │
+├──────────────────────────────────────────────┤
+│  Identity Layer  │  Search Layer  │ API Layer │
+├──────────────────────────────────────────────┤
+│                  Data Layer                  │
+└──────────────────────────────────────────────┘
+```
 
-Bu qism foydalanuvchiga xizmatlar, qidiruv, profillari, auth va umumiy ekotizimni ko‘rsatadi.
+## 1. Core Components
 
-- landing page
-- search experience
-- user profile
-- login / registration
-- dashboard
+### 1.1 Frontend / User Interface
+Shows users the services, search, profiles, authentication, and the ecosystem as a whole.
 
-### 1.2 Identity layer
+- Landing page
+- Search experience
+- User profile
+- Login / registration
+- Dashboard
 
-Ushbu qism barcha xizmatlar uchun yagona akkaunt va kirishni boshqaradi.
+### 1.2 Identity Layer
+Manages a single account and sign-in across all services.
 
-- login / logout
-- session management
-- access tokens
-- social / email auth
-- user roles
+- Login / logout
+- Session management
+- Access tokens
+- Social / email authentication
+- User roles
 
-### 1.3 Search layer
+### 1.3 Search Layer
+Yulemdo Search gives users fast, relevant, and meaningful results.
 
-Yulemdo Search xizmatlari foydalanuvchiga tez, moslashgan va mazmunli natijalarni taqdim etadi.
+- Web search
+- Local indexing
+- Content ranking
+- Language-aware search
 
-- web search
-- local indexing
-- content ranking
-- language-aware search
+### 1.4 API Layer
+The planned developer platform will need an API and SDK approach.
 
-### 1.4 API layer
+- Public APIs
+- Internal services
+- Protected endpoints
+- Webhook callbacks
+- Documentation portal
 
-Reja qilinayotgan developer platform uchun API va SDK yondashuvi kerak bo‘ladi.
+### 1.5 Data Layer
+All services need a database, caching, and analytics mechanisms.
 
-- public APIs
-- internal services
-- protected endpoints
-- webhook callbacks
-- documentation portal
+- Relational database
+- Object storage
+- Cache layer
+- Metrics and logs
+- Analytics data
 
-### 1.5 Data layer
+## 2. Design Principles
 
-Barcha xizmatlar uchun ma’lumotlar bazasi, cache va analytics mexanizmlari kerak bo‘ladi.
+The ecosystem should be designed around these principles:
 
-- relational database
-- object storage
-- cache layer
-- metrics and logs
-- analytics data
+- Single identity
+- Processing suited to the local language
+- Simple integration between services
+- Security first
+- API-first approach
+- Readiness for future AI integration
 
-## 2. Umumiy model
+## 3. Integrations
 
-Yulemdo ekotizimini quyidagi prinsiplar asosida loyihalash foydali bo‘ladi:
+For a clear architecture, these integrations should be defined explicitly:
 
-- yagona identifikatsiya
-- mahalliy tilga mos ishlov berish
-- xizmatlar orasidagi oddiy integratsiya
-- xavfsizlik birinchi prinsip
-- API first yondashuv
-- kelajakdagi AI integratsiyasi uchun moslik
+- Auth ↔ Frontend
+- Auth ↔ Search
+- Search ↔ Content sources
+- API ↔ Developer portal
+- Analytics ↔ All services
 
-## 3. Integratsiya uslubi
+## 4. Security & Standards
 
-Sizning arxitektura aniq bo‘lishi uchun quyidagi integratsiyalar ajratilishi kerak:
+- Secure authentication with JWT / refresh tokens
+- Role-based access control (RBAC)
+- Rate limiting
+- Secret management
+- Audit logging
+- HTTPS and a CSP / security-headers policy
 
-- auth ↔ frontend
-- auth ↔ search
-- search ↔ content sources
-- API ↔ developer portal
-- analytics ↔ all services
+## 5. Development Principles
 
-## 4. Xavfsizlik va standartlar
+- Work module by module
+- Document shared decisions
+- Version the API
+- Automate testing
+- Monitoring and logging
 
-- JWT / refresh tokens bilan xavfsiz autentifikatsiya
-- role-based access control
-- rate limiting
-- secret management
-- audit logging
-- HTTPS va CSP/headers siyosati
+## 6. Summary
 
-## 5. Rivojlanish tamoyillari
-
-- modullar bo‘yicha ishlash
-- umumiy qarorlar uchun dokumentatsiya
-- API uchun versiyalash
-- testlarni avtomatlashtirish
-- monitoring va logging
-
-## 6. Xulosa
-
-Yulemdo ekotizimi nafaqat qidiruv yoki login tizimi emas, balki bir nechta xizmatlarni birlashtiruvchi digital platforma bo‘lib rivojlanishi kerak. Bu yerda asosiy ustuvor — ishlatish qulayligi, xavfsizlik va kelajakdagi kengaytirish imkoniyati.
+Yulemdo should grow beyond a search or login system into a digital platform that unites many services. The top priorities are ease of use, security, and room for future expansion.
