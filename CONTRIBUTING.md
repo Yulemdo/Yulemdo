@@ -1,37 +1,53 @@
-# Contributing to Yulemdo
+# 🤝 Contributing to Yulemdo
 
-Yulemdo — O‘zbekistonda yaratilayotgan ochiq va mustaqil raqamli ekotizim. Loyiha hali faol rivojlanish bosqichida, shuning uchun fikrlar, takliflar va kichik tuzatishlar ham muhim.
+Thank you for your interest in **Yulemdo**, an open and independent digital ecosystem built in Uzbekistan. The project is still in active development, so ideas, suggestions, and even small fixes are all valuable.
 
-## Qanday hissa qo‘shish mumkin?
+---
 
-- Xatolik haqida issue ochish
-- Yangi imkoniyat taklif qilish
-- Hujjatlarni yaxshilash
-- O‘zbek tilidagi matnlarni tahrirlash
-- Kod, test yoki misol loyiha qo‘shish
+## 💡 Ways to Contribute
 
-## Pull request jarayoni
+- 🐞 Report a bug by opening an issue
+- ✨ Suggest a new feature
+- 📚 Improve the documentation
+- ✍️ Proofread and improve Uzbek-language text
+- 🧪 Add code, tests, or example projects
 
-1. Repository’ni fork qiling va yangi branch yarating:
+---
+
+## 🔀 Pull Request Process
+
+1. **Fork** the repository and create a new branch:
    ```bash
-   git checkout -b feature/qisqa-nom
+   git checkout -b feature/short-name
    ```
-2. O‘zgarishingizni kichik va aniq commitlarga ajrating.
-3. Testlar mavjud bo‘lsa, ularni ishga tushiring.
-4. Pull request ochib, o‘zgarish maqsadini va tekshirish qadamlarini yozing.
+2. Split your changes into small, focused commits.
+3. Run the tests, if there are any.
+4. Open a pull request and describe the purpose of your change and how to verify it.
 
-## Commit xabarlari
+---
 
-Commit xabarlarini qisqa va mazmunli yozing. Masalan:
+## 📝 Commit Messages
 
-- `docs: contribute guide qo‘shildi`
-- `feat: search API uchun misol qo‘shildi`
-- `fix: README havolasi tuzatildi`
+Write short, meaningful commit messages using a type prefix (`docs`, `feat`, `fix`, ...). For example:
 
-## Til va uslub
+- `docs: add contributing guide`
+- `feat: add example for the search API`
+- `fix: correct README link`
 
-Foydalanuvchi ko‘radigan matnlarda sodda, tushunarli o‘zbek tilidan foydalaning. Texnik nomlar uchun umumiy qabul qilingan inglizcha atamalarni qavs ichida berish mumkin.
+---
 
-## Savollar
+## 🌐 Language & Style
 
-Noaniq masalalarda avval issue oching — qarorlar ochiq muhokama qilinishi va keyinchalik hujjatlashtirilishi kerak.
+- User-facing text should be written in simple, clear Uzbek.
+- For technical terms, you may give the commonly accepted English term in parentheses.
+- Project documentation such as the README may be written in English.
+
+---
+
+## ❓ Questions
+
+If something is unclear, please **open an issue first**. Decisions should be discussed openly and documented afterward.
+
+---
+
+Thank you for helping build Yulemdo! 🦊
