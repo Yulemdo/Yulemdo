@@ -5,6 +5,7 @@
 Yulemdo is a long-term project that unites modern digital services, search, and identity into a single ecosystem for users in Uzbekistan — and grows step by step into AI, hardware, logistics, aviation, and aerospace.
 
 🌐 **Website:** [www.yulemdo.uz](https://www.yulemdo.uz)
+🌐 **Website:** [www.yulemdo.com](https://www.yulemdo.com)
 
 ---
 
