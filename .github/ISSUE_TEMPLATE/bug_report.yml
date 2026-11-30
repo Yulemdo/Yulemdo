@@ -1,29 +1,28 @@
-name: Xatolik haqida xabar
-about: Yulemdo’da topilgan muammo haqida xabar bering
+name: "🐞 Bug Report"
+description: "Report a problem you found in Yulemdo"
 title: "[BUG] "
-labels: bug
-assignees: ''
+labels: ["bug"]
 
 body:
   - type: markdown
     attributes:
       value: |
-        Xabar berganingiz uchun rahmat! Muammoni imkon qadar batafsil tasvirlang.
+        Thanks for reporting! Please describe the problem in as much detail as you can.
 
   - type: textarea
     id: description
     attributes:
-      label: Muammo tavsifi
-      description: Nima sodir bo‘ldi?
-      placeholder: Muammoni qisqacha va aniq yozing.
+      label: Problem description
+      description: What happened?
+      placeholder: Describe the problem briefly and clearly.
     validations:
       required: true
 
   - type: textarea
     id: steps
     attributes:
-      label: Takrorlash qadamlari
-      description: Muammoni qayta ko‘rish uchun qanday qadamlar kerak?
+      label: Steps to reproduce
+      description: What steps are needed to see the problem again?
       placeholder: |
         1. ...
         2. ...
@@ -34,19 +33,20 @@ body:
   - type: textarea
     id: expected
     attributes:
-      label: Kutilgan natija
-      description: Aslida nima bo‘lishi kerak edi?
+      label: Expected result
+      description: What should have happened instead?
     validations:
       required: true
 
   - type: input
     id: environment
     attributes:
-      label: Muhit
-      placeholder: Brauzer, operatsion tizim yoki qurilma
+      label: Environment
+      description: Where did you see the problem?
+      placeholder: Browser, operating system, or device
 
   - type: textarea
     id: additional
     attributes:
-      label: Qo‘shimcha ma’lumot
-      description: Screenshot, log yoki boshqa foydali ma’lumotlarni qo‘shing.
+      label: Additional information
+      description: Add screenshots, logs, or any other useful details.

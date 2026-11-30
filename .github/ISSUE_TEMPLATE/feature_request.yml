@@ -1,34 +1,38 @@
-name: Yangi imkoniyat taklifi
-about: Yulemdo uchun yangi g‘oya yoki imkoniyat taklif qiling
+name: "✨ Feature Request"
+description: "Suggest a new idea or feature for Yulemdo"
 title: "[FEATURE] "
-labels: enhancement
-assignees: ''
+labels: ["enhancement"]
 
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your idea! The clearer the proposal, the easier it is to discuss.
+
   - type: textarea
     id: problem
     attributes:
-      label: Qaysi muammoni hal qiladi?
-      description: Bu imkoniyat kimga va qanday foyda beradi?
+      label: What problem does it solve?
+      description: Who would benefit from this feature, and how?
     validations:
       required: true
 
   - type: textarea
     id: solution
     attributes:
-      label: Taklif qilinayotgan yechim
-      description: G‘oyangizni iloji boricha aniq tasvirlang.
+      label: Proposed solution
+      description: Describe your idea as clearly as possible.
     validations:
       required: true
 
   - type: textarea
     id: alternatives
     attributes:
-      label: Muqobil variantlar
-      description: Qanday boshqa yechimlarni ko‘rib chiqdingiz?
+      label: Alternatives considered
+      description: What other solutions have you considered?
 
   - type: textarea
     id: additional
     attributes:
-      label: Qo‘shimcha ma’lumot
-      description: Misollar, dizaynlar yoki havolalarni qo‘shing.
+      label: Additional information
+      description: Add examples, designs, or links.
